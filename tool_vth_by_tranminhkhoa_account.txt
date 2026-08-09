@@ -5,4 +5,9 @@ https://escapemaster.net/battleroyale/?userId=6123391&secretKey=462db19e41723253
 https://escapemaster.net/battleroyale/?userId=11374018&secretKey=f74a64d605a5affb4764b5aeba7a4bb19e77b2d549549282f87b55e16551cf2b&language=vi-VN
 https://escapemaster.net/battleroyale/?userId=3748658&secretKey=26c3eaaa839890ee20acc134010cf40b72163f03627ce1f248901cf7f3dbe9c9&language=vi-VN
 https://escapemaster.net/battleroyale/?userId=11416458&secretKey=d5a1d77d2942a31288fb88898bf69e77368f991cf531165ab408192736a998d8&language=vi-VN
-https://escapemaster.net/battleroyale/?user
+https://escapemaster.net/battleroyale/?userId=3913905&secretKey=8c71be757ea8bbfd11669c2400461cec8536bee1a9556b703a525d7ea391b852&language=vi-VN
+https://escapemaster.net/battleroyale/?userId=3910107&secretKey=18ad182e9fc39102913c9a5449366c7d77475626aea24e8370509287f55f03dc&language=vi-VN
+https://escapemaster.net/battleroyale/?userId=5601257&secretKey=d72f0f004c93a99c7015d9d1fb7b7b44bd6d48cafb9bef00f019c64d286dd80a&language=vi-VN
+https://escapemaster.net/battleroyale/?userId=5609395&secretKey=b10e24ad174b179dbe6457af90949a3a8a3d125755b654d0c1f24de4fd10d6f1&language=vi-VN
+https://escapemaster.net/battleroyale/?userId=10417854&secretKey=0cf0fbe95052c731471365030fe3dc9c901e92bc3ed572485b79dc8522187006&language=vi-VN
+https://escapemaster.net/battleroyale/?userId=6384486&secretKey=168afa583c008c5e97ad65cd36246c9daa2a95f586d0f78c3e26e3d4508df646&language=vi-VN
